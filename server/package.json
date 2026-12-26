@@ -1,0 +1,34 @@
+{
+  "name": "plexus-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "promote-admin": "node scripts/promote-admin.js",
+    "cleanup-attachments": "node scripts/cleanup-attachments.js",
+    "test:load": "node scripts/load-test.js",
+    "test:unit": "node --test --test-concurrency=1 test/p2pSessions.test.js test/fileDeleteQueue.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "busboy": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4"
+  }
+}

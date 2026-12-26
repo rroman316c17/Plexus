@@ -1,0 +1,37 @@
+
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local user data
+/server/uploads/
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.part
+*.tmp
+
+# macOS
+.DS_Store
+._*
+
+# Local archives and database backups
+*.zip
+*.dump
+*.backup
+
+# Local load-test reports
+/server/test-results/
